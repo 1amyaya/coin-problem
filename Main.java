@@ -95,7 +95,6 @@ public class Main
         System.out.println(minCoins[minCoins.length-1]);
     
     
-        //final stretch
         System.out.println("and this is the coins: ");
         for (int i=minCoins.length-1 ; i>0 ; i=i){
             System.out.print(other[i]+" ");
